@@ -1,1 +1,1 @@
-vless://6be6333c-476d-4eca-bc1b-50f17d80b7c6@178.248.232.105:55443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo&security=reality&sid=228c1a2e913d1f05&sni=rutube.ru&spx=%2F&type=raw#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%231
+vless://8254e249-8efe-480e-9def-0a965167b822@185.86.145.141:31312?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=F3ZzIq_TPiL-4PZVYqp8KaEvz8lwaryC63HMNLdbZXI&security=reality&sid=15affa0af66dfc79&sni=ya.ru&type=raw#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%E2%80%94%20%238
